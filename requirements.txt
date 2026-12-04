@@ -1,0 +1,22 @@
+# Install PyTorch and CUDA extensions following the TRELLIS setup.
+numpy<2
+plyfile
+pandas
+pillow
+rembg[cpu]>=2.0.61
+tqdm
+scipy
+trimesh
+open3d
+opencv-python-headless
+easydict
+huggingface_hub
+safetensors
+tensorboard
+imageio
+imageio-ffmpeg
+xatlas
+pyvista
+pymeshfix
+igraph
+utils3d @ git+https://github.com/EasternJournalist/utils3d.git@9a4eb15e4021b67b12c460c7057d642626897ec8

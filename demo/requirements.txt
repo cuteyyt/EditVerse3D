@@ -1,0 +1,2 @@
+# The viewer imports a frontend module from the Gradio 6.13.0 bundle.
+gradio==6.13.0
